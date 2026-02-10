@@ -1,0 +1,8 @@
+{
+  "name": "MarketLens – AI Decision Intelligence",
+  "description": "MarketLens is a sophisticated Stock Market Decision Intelligence Assistant powered by Gemini 3. It provides multimodal analysis of charts, fundamentals, and sentiment to help investors reason through market behaviors without providing direct financial advice.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
